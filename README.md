@@ -24,4 +24,6 @@ Welcome to **MSM8960 Hell**.
 
 ![Inside the MSM8960 XPU](gallery/xpu_0.png)
 
+![Inside the MSM8960 AP dual-core](gallery/ap_0.png)
+
 ![The interconnect lines won't stay still](gallery/line_0.png)
