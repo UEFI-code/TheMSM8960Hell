@@ -19,6 +19,7 @@ Here, undefined behavior isn't an edge case. It's the weather.
 Welcome to **MSM8960 Hell**.
 
 > Play STUPID game, win STUPID prize.
+
 > Play Qcom game, win Qcom prize.
 
 ![Inside the MSM8960 XPU](gallery/xpu_0.png)
